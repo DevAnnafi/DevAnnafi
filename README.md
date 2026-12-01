@@ -9,7 +9,8 @@ Check out my [coding portfolio](https://annafiislam.com)
 
 ## Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/axnnafi) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/annafi-islam) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@annafi.islam02) 	
-[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@islamannafi) [![X](https://shields.io)](https://x.com/AnnafiIslam)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@islamannafi) [![X](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMzUiIGhlaWdodD0iMjgiIHZpZXdCb3g9IjAgMCAxMzUgMjgiPjxyZWN0IHdpZHRoPSIxMzUiIGhlaWdodD0iMjgiIHJ4PSI0IiBmaWxsPSIjMDAwMDAwIi8+PHBhdGggZmlsbD0iI2ZmZmZmZiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAsIDYpIHNjYWxlKDAuNjUpIiBkPSJNMTguOTAxIDEuMTUzSDIyLjU4bC04LjA0IDkuMTlMMjQgMjIuODQ2aC03LjQwNmwtNS44LTcuNTg0LTYuNjM4IDcuNTg0SC40NzRsOC42LTkuODNMMCAxLjE1NGg3LjU5NGw1LjI0MyA2LjkzMlpNMTcuNjEgMjAuNjQ0aDIuMDM5TDYuNDg2IDMuMjRINC4yOThaIi8+PHRleHQgeD0iMzQiIHk9IjE4IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0iVmVyZGFuYSxHZW5ldmEsRGVqYVZ1IFNhbnMsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPkBBbm5hZmlJc2xhbTwvdGV4dD48L3N2Zz4=)](https://x.com/AnnafiIslam)
+
 
 
 
